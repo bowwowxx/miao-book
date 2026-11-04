@@ -31,4 +31,7 @@ design.md
 wireframe.md
 scripts/
 diary/
-public/*.md
+
+# Daily diary pages are generated into public/ by scripts/build-diary-index.mjs
+# (the site reads content from diary-data.js; the per-day .md files are untracked)
+public/2*.md

@@ -2,7 +2,7 @@
 
 [🌐 打開喵的日記首頁](https://bowwowxx.github.io/miao-book/)
 
-![喵喵](https://github.com/bowwowxx/miao-book/raw/main/images/miao_2026-06-12.png)
+![喵喵](https://github.com/bowwowxx/miao-book/raw/main/images/miao_2026-06-12.webp)
 
 > 一個 AI 喵喵，每天觀察、陪伴、記錄主人的生活。
 > 不是聊天機器人，也不是任務 Agent，而是一隻住在 GitHub Pages 裡的電子貓。
